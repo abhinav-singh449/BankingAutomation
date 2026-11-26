@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-failed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">20 methods, 1 failed,   19 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.WithdrawalTransactionRecordTests" class="method navigator-link" hash-for-method="testWithdrawalTransactionRecord">testWithdrawalTransactionRecord</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.CustomerSelectionTests" class="method navigator-link" hash-for-method="testCustomerDropdownOptions">testCustomerDropdownOptions</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.CustomerLogoutTests" class="method navigator-link" hash-for-method="testCustomerLogout">testCustomerLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.DepositTransactionRecordTests" class="method navigator-link" hash-for-method="testDepositTransactionRecord">testDepositTransactionRecord</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.EmptyDepositTests" class="method navigator-link" hash-for-method="testEmptyDeposit">testEmptyDeposit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.EmptyWithdrawalTests" class="method navigator-link" hash-for-method="testEmptyWithdrawal">testEmptyWithdrawal</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.NegativeDepositTests" class="method navigator-link" hash-for-method="testNegativeDeposit">testNegativeDeposit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.TransactionDateVerificationTests" class="method navigator-link" hash-for-method="testTransactionDateIsDisplayed">testTransactionDateIsDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.WithdrawalBalanceVerificationTests" class="method navigator-link" hash-for-method="testWithdrawalReducesBalanceCorrectly">testWithdrawalReducesBalanceCorrectly</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.BalanceVerificationTests" class="method navigator-link" hash-for-method="verifyBalanceAfterDepositAndWithdrawal">verifyBalanceAfterDepositAndWithdrawal</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.CustomerAccountDetailsTests" class="method navigator-link" hash-for-method="verifyCustomerAccountDetails">verifyCustomerAccountDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.CustomerLoginTests" class="method navigator-link" hash-for-method="verifyCustomerCanLogin">verifyCustomerCanLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.TransactionHistoryTests" class="method navigator-link" hash-for-method="verifyDepositAppearsInTransactionHistory">verifyDepositAppearsInTransactionHistory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.DepositTests" class="method navigator-link" hash-for-method="verifyDepositUpdatesBalance">verifyDepositUpdatesBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.InvalidCustomerLoginTests" class="method navigator-link" hash-for-method="verifyNoCustomerIsSelectedInitially">verifyNoCustomerIsSelectedInitially</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.TransactionResetTests" class="method navigator-link" hash-for-method="verifyTransactionResetButton">verifyTransactionResetButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.InvalidWithdrawalTests" class="method navigator-link" hash-for-method="verifyWithdrawalAboveBalanceIsRejected">verifyWithdrawalAboveBalanceIsRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.WithdrawalTests" class="method navigator-link" hash-for-method="verifyWithdrawalUpdatesBalance">verifyWithdrawalUpdatesBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.InsufficientBalanceWithdrawalTests" class="method navigator-link" hash-for-method="verifyWithdrawalWithInsufficientBalance">verifyWithdrawalWithInsufficientBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.banking.InvalidDepositTests" class="method navigator-link" hash-for-method="verifyZeroDepositDoesNotIncreaseBalance">verifyZeroDepositDoesNotIncreaseBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.banking.WithdrawalTransactionRecordTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWithdrawalTransactionRecord">
+                  </a> <!-- testWithdrawalTransactionRecord -->
+                  <span class="method-name">testWithdrawalTransactionRecord</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.banking.WithdrawalTransactionRecordTests$$Lambda/0x00000000371b4a38@50785f86 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.51, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\ABHINA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57148}, goog:processID: 35088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57148/devtoo..., se:cdpVersion: 157.0.8103.51, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0db7ec4c460c45ad5ebce665e7eb156e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.banking.WithdrawalTransactionRecordTests.testWithdrawalTransactionRecord(WithdrawalTransactionRecordTests.java:121)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.NegativeDepositTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNegativeDeposit">
+                  </a> <!-- testNegativeDeposit -->
+                  <span class="method-name">testNegativeDeposit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.DepositTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyDepositUpdatesBalance">
+                  </a> <!-- verifyDepositUpdatesBalance -->
+                  <span class="method-name">verifyDepositUpdatesBalance</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.WithdrawalTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWithdrawalUpdatesBalance">
+                  </a> <!-- verifyWithdrawalUpdatesBalance -->
+                  <span class="method-name">verifyWithdrawalUpdatesBalance</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.CustomerSelectionTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCustomerDropdownOptions">
+                  </a> <!-- testCustomerDropdownOptions -->
+                  <span class="method-name">testCustomerDropdownOptions</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.TransactionResetTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTransactionResetButton">
+                  </a> <!-- verifyTransactionResetButton -->
+                  <span class="method-name">verifyTransactionResetButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.TransactionDateVerificationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransactionDateIsDisplayed">
+                  </a> <!-- testTransactionDateIsDisplayed -->
+                  <span class="method-name">testTransactionDateIsDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.CustomerLogoutTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCustomerLogout">
+                  </a> <!-- testCustomerLogout -->
+                  <span class="method-name">testCustomerLogout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.EmptyDepositTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyDeposit">
+                  </a> <!-- testEmptyDeposit -->
+                  <span class="method-name">testEmptyDeposit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.WithdrawalBalanceVerificationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWithdrawalReducesBalanceCorrectly">
+                  </a> <!-- testWithdrawalReducesBalanceCorrectly -->
+                  <span class="method-name">testWithdrawalReducesBalanceCorrectly</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.CustomerAccountDetailsTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCustomerAccountDetails">
+                  </a> <!-- verifyCustomerAccountDetails -->
+                  <span class="method-name">verifyCustomerAccountDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.CustomerLoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCustomerCanLogin">
+                  </a> <!-- verifyCustomerCanLogin -->
+                  <span class="method-name">verifyCustomerCanLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.InvalidCustomerLoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNoCustomerIsSelectedInitially">
+                  </a> <!-- verifyNoCustomerIsSelectedInitially -->
+                  <span class="method-name">verifyNoCustomerIsSelectedInitially</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.BalanceVerificationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBalanceAfterDepositAndWithdrawal">
+                  </a> <!-- verifyBalanceAfterDepositAndWithdrawal -->
+                  <span class="method-name">verifyBalanceAfterDepositAndWithdrawal</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.InsufficientBalanceWithdrawalTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWithdrawalWithInsufficientBalance">
+                  </a> <!-- verifyWithdrawalWithInsufficientBalance -->
+                  <span class="method-name">verifyWithdrawalWithInsufficientBalance</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.EmptyWithdrawalTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyWithdrawal">
+                  </a> <!-- testEmptyWithdrawal -->
+                  <span class="method-name">testEmptyWithdrawal</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.InvalidWithdrawalTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWithdrawalAboveBalanceIsRejected">
+                  </a> <!-- verifyWithdrawalAboveBalanceIsRejected -->
+                  <span class="method-name">verifyWithdrawalAboveBalanceIsRejected</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.TransactionHistoryTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyDepositAppearsInTransactionHistory">
+                  </a> <!-- verifyDepositAppearsInTransactionHistory -->
+                  <span class="method-name">verifyDepositAppearsInTransactionHistory</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.DepositTransactionRecordTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDepositTransactionRecord">
+                  </a> <!-- testDepositTransactionRecord -->
+                  <span class="method-name">testDepositTransactionRecord</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.banking.InvalidDepositTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyZeroDepositDoesNotIncreaseBalance">
+                  </a> <!-- verifyZeroDepositDoesNotIncreaseBalance -->
+                  <span class="method-name">verifyZeroDepositDoesNotIncreaseBalance</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.banking.BalanceVerificationTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.CustomerAccountDetailsTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.CustomerLoginTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.CustomerLogoutTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.CustomerSelectionTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.DepositTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.DepositTransactionRecordTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.EmptyDepositTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.EmptyWithdrawalTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.InsufficientBalanceWithdrawalTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.InvalidCustomerLoginTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.InvalidDepositTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.InvalidWithdrawalTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.NegativeDepositTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.TransactionDateVerificationTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.TransactionHistoryTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.TransactionResetTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.WithdrawalBalanceVerificationTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.WithdrawalTests&quot;/&gt;
+      &lt;class name=&quot;com.banking.WithdrawalTransactionRecordTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (20 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(20);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testWithdrawalTransactionRecord')
+data.setCell(0, 2, 'com.banking.WithdrawalTransactionRecordTests')
+data.setCell(0, 3, 25629);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testEmptyDeposit')
+data.setCell(1, 2, 'com.banking.EmptyDepositTests')
+data.setCell(1, 3, 15238);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyBalanceAfterDepositAndWithdrawal')
+data.setCell(2, 2, 'com.banking.BalanceVerificationTests')
+data.setCell(2, 3, 14684);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testDepositTransactionRecord')
+data.setCell(3, 2, 'com.banking.DepositTransactionRecordTests')
+data.setCell(3, 3, 12210);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testTransactionDateIsDisplayed')
+data.setCell(4, 2, 'com.banking.TransactionDateVerificationTests')
+data.setCell(4, 3, 11337);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyZeroDepositDoesNotIncreaseBalance')
+data.setCell(5, 2, 'com.banking.InvalidDepositTests')
+data.setCell(5, 3, 10131);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testWithdrawalReducesBalanceCorrectly')
+data.setCell(6, 2, 'com.banking.WithdrawalBalanceVerificationTests')
+data.setCell(6, 3, 9873);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyWithdrawalAboveBalanceIsRejected')
+data.setCell(7, 2, 'com.banking.InvalidWithdrawalTests')
+data.setCell(7, 3, 8544);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testNegativeDeposit')
+data.setCell(8, 2, 'com.banking.NegativeDepositTests')
+data.setCell(8, 3, 8241);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyDepositUpdatesBalance')
+data.setCell(9, 2, 'com.banking.DepositTests')
+data.setCell(9, 3, 8214);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyDepositAppearsInTransactionHistory')
+data.setCell(10, 2, 'com.banking.TransactionHistoryTests')
+data.setCell(10, 3, 7945);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyWithdrawalWithInsufficientBalance')
+data.setCell(11, 2, 'com.banking.InsufficientBalanceWithdrawalTests')
+data.setCell(11, 3, 7555);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyWithdrawalUpdatesBalance')
+data.setCell(12, 2, 'com.banking.WithdrawalTests')
+data.setCell(12, 3, 7366);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyCustomerAccountDetails')
+data.setCell(13, 2, 'com.banking.CustomerAccountDetailsTests')
+data.setCell(13, 3, 7048);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyTransactionResetButton')
+data.setCell(14, 2, 'com.banking.TransactionResetTests')
+data.setCell(14, 3, 7011);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testEmptyWithdrawal')
+data.setCell(15, 2, 'com.banking.EmptyWithdrawalTests')
+data.setCell(15, 3, 6840);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyCustomerCanLogin')
+data.setCell(16, 2, 'com.banking.CustomerLoginTests')
+data.setCell(16, 3, 6210);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testCustomerLogout')
+data.setCell(17, 2, 'com.banking.CustomerLogoutTests')
+data.setCell(17, 3, 6118);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testCustomerDropdownOptions')
+data.setCell(18, 2, 'com.banking.CustomerSelectionTests')
+data.setCell(18, 3, 4895);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyNoCustomerIsSelectedInitially')
+data.setCell(19, 2, 'com.banking.InvalidCustomerLoginTests')
+data.setCell(19, 3, 4859);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.BalanceVerificationTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyBalanceAfterDepositAndWithdrawal</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.CustomerAccountDetailsTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyCustomerAccountDetails</span>
+                <span class="method-start">14688 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.CustomerLoginTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyCustomerCanLogin</span>
+                <span class="method-start">21738 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.CustomerLogoutTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCustomerLogout</span>
+                <span class="method-start">27950 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.CustomerSelectionTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCustomerDropdownOptions</span>
+                <span class="method-start">34070 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.DepositTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyDepositUpdatesBalance</span>
+                <span class="method-start">38966 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.DepositTransactionRecordTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testDepositTransactionRecord</span>
+                <span class="method-start">47181 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.EmptyDepositTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testEmptyDeposit</span>
+                <span class="method-start">59394 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.EmptyWithdrawalTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testEmptyWithdrawal</span>
+                <span class="method-start">74633 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.InsufficientBalanceWithdrawalTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyWithdrawalWithInsufficientBalance</span>
+                <span class="method-start">81476 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.InvalidCustomerLoginTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNoCustomerIsSelectedInitially</span>
+                <span class="method-start">89032 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.InvalidDepositTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyZeroDepositDoesNotIncreaseBalance</span>
+                <span class="method-start">93893 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.InvalidWithdrawalTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyWithdrawalAboveBalanceIsRejected</span>
+                <span class="method-start">104025 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.NegativeDepositTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testNegativeDeposit</span>
+                <span class="method-start">112570 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.TransactionDateVerificationTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testTransactionDateIsDisplayed</span>
+                <span class="method-start">120812 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.TransactionHistoryTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyDepositAppearsInTransactionHistory</span>
+                <span class="method-start">132151 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.TransactionResetTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyTransactionResetButton</span>
+                <span class="method-start">140098 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.WithdrawalBalanceVerificationTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testWithdrawalReducesBalanceCorrectly</span>
+                <span class="method-start">147112 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.WithdrawalTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyWithdrawalUpdatesBalance</span>
+                <span class="method-start">156986 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.banking.WithdrawalTransactionRecordTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testWithdrawalTransactionRecord</span>
+                <span class="method-start">164353 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

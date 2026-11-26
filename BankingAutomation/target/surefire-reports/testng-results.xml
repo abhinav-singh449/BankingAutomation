@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="19" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-12T13:39:11 IST" name="Surefire suite" finished-at="2026-11-12T13:42:21 IST" duration-ms="190041">
+    <groups>
+    </groups>
+    <test started-at="2026-11-12T13:39:11 IST" name="Surefire test" finished-at="2026-11-12T13:42:21 IST" duration-ms="190041">
+      <class name="com.banking.NegativeDepositTests">
+        <test-method signature="testNegativeDeposit()[pri:0, instance:com.banking.NegativeDepositTests@2b546384]" started-at="2026-11-12T13:41:03 IST" name="testNegativeDeposit" finished-at="2026-11-12T13:41:12 IST" duration-ms="8241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeDeposit -->
+      </class> <!-- com.banking.NegativeDepositTests -->
+      <class name="com.banking.InvalidCustomerLoginTests">
+        <test-method signature="verifyNoCustomerIsSelectedInitially()[pri:0, instance:com.banking.InvalidCustomerLoginTests@75c072cb]" started-at="2026-11-12T13:40:40 IST" name="verifyNoCustomerIsSelectedInitially" finished-at="2026-11-12T13:40:45 IST" duration-ms="4859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoCustomerIsSelectedInitially -->
+      </class> <!-- com.banking.InvalidCustomerLoginTests -->
+      <class name="com.banking.InsufficientBalanceWithdrawalTests">
+        <test-method signature="verifyWithdrawalWithInsufficientBalance()[pri:0, instance:com.banking.InsufficientBalanceWithdrawalTests@5b0abc94]" started-at="2026-11-12T13:40:32 IST" name="verifyWithdrawalWithInsufficientBalance" finished-at="2026-11-12T13:40:40 IST" duration-ms="7555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWithdrawalWithInsufficientBalance -->
+      </class> <!-- com.banking.InsufficientBalanceWithdrawalTests -->
+      <class name="com.banking.DepositTransactionRecordTests">
+        <test-method signature="testDepositTransactionRecord()[pri:0, instance:com.banking.DepositTransactionRecordTests@482cd91f]" started-at="2026-11-12T13:39:58 IST" name="testDepositTransactionRecord" finished-at="2026-11-12T13:40:10 IST" duration-ms="12210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDepositTransactionRecord -->
+      </class> <!-- com.banking.DepositTransactionRecordTests -->
+      <class name="com.banking.EmptyWithdrawalTests">
+        <test-method signature="testEmptyWithdrawal()[pri:0, instance:com.banking.EmptyWithdrawalTests@7d68ef40]" started-at="2026-11-12T13:40:26 IST" name="testEmptyWithdrawal" finished-at="2026-11-12T13:40:32 IST" duration-ms="6840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyWithdrawal -->
+      </class> <!-- com.banking.EmptyWithdrawalTests -->
+      <class name="com.banking.InvalidDepositTests">
+        <test-method signature="verifyZeroDepositDoesNotIncreaseBalance()[pri:0, instance:com.banking.InvalidDepositTests@1f1c7bf6]" started-at="2026-11-12T13:40:45 IST" name="verifyZeroDepositDoesNotIncreaseBalance" finished-at="2026-11-12T13:40:55 IST" duration-ms="10131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyZeroDepositDoesNotIncreaseBalance -->
+      </class> <!-- com.banking.InvalidDepositTests -->
+      <class name="com.banking.BalanceVerificationTests">
+        <test-method signature="verifyBalanceAfterDepositAndWithdrawal()[pri:0, instance:com.banking.BalanceVerificationTests@52e677af]" started-at="2026-11-12T13:39:11 IST" name="verifyBalanceAfterDepositAndWithdrawal" finished-at="2026-11-12T13:39:26 IST" duration-ms="14684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBalanceAfterDepositAndWithdrawal -->
+      </class> <!-- com.banking.BalanceVerificationTests -->
+      <class name="com.banking.CustomerLoginTests">
+        <test-method signature="verifyCustomerCanLogin()[pri:0, instance:com.banking.CustomerLoginTests@40e6dfe1]" started-at="2026-11-12T13:39:33 IST" name="verifyCustomerCanLogin" finished-at="2026-11-12T13:39:39 IST" duration-ms="6210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCustomerCanLogin -->
+      </class> <!-- com.banking.CustomerLoginTests -->
+      <class name="com.banking.WithdrawalTransactionRecordTests">
+        <test-method signature="testWithdrawalTransactionRecord()[pri:0, instance:com.banking.WithdrawalTransactionRecordTests@2c34f934]" started-at="2026-11-12T13:41:55 IST" name="testWithdrawalTransactionRecord" finished-at="2026-11-12T13:42:21 IST" duration-ms="25629" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.banking.WithdrawalTransactionRecordTests$$Lambda/0x00000000371b4a38@50785f86 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.51, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\ABHINA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57148}, goog:processID: 35088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57148/devtoo..., se:cdpVersion: 157.0.8103.51, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0db7ec4c460c45ad5ebce665e7eb156e]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.banking.WithdrawalTransactionRecordTests$$Lambda/0x00000000371b4a38@50785f86 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.51, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\ABHINA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57148}, goog:processID: 35088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57148/devtoo..., se:cdpVersion: 157.0.8103.51, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0db7ec4c460c45ad5ebce665e7eb156e
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.banking.WithdrawalTransactionRecordTests.testWithdrawalTransactionRecord(WithdrawalTransactionRecordTests.java:121)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithdrawalTransactionRecord -->
+      </class> <!-- com.banking.WithdrawalTransactionRecordTests -->
+      <class name="com.banking.CustomerAccountDetailsTests">
+        <test-method signature="verifyCustomerAccountDetails()[pri:0, instance:com.banking.CustomerAccountDetailsTests@2890c451]" started-at="2026-11-12T13:39:26 IST" name="verifyCustomerAccountDetails" finished-at="2026-11-12T13:39:33 IST" duration-ms="7048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCustomerAccountDetails -->
+      </class> <!-- com.banking.CustomerAccountDetailsTests -->
+      <class name="com.banking.DepositTests">
+        <test-method signature="verifyDepositUpdatesBalance()[pri:0, instance:com.banking.DepositTests@3ec300f1]" started-at="2026-11-12T13:39:50 IST" name="verifyDepositUpdatesBalance" finished-at="2026-11-12T13:39:58 IST" duration-ms="8214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDepositUpdatesBalance -->
+      </class> <!-- com.banking.DepositTests -->
+      <class name="com.banking.CustomerSelectionTests">
+        <test-method signature="testCustomerDropdownOptions()[pri:0, instance:com.banking.CustomerSelectionTests@105fece7]" started-at="2026-11-12T13:39:45 IST" name="testCustomerDropdownOptions" finished-at="2026-11-12T13:39:50 IST" duration-ms="4895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCustomerDropdownOptions -->
+      </class> <!-- com.banking.CustomerSelectionTests -->
+      <class name="com.banking.WithdrawalTests">
+        <test-method signature="verifyWithdrawalUpdatesBalance()[pri:0, instance:com.banking.WithdrawalTests@55ca8de8]" started-at="2026-11-12T13:41:48 IST" name="verifyWithdrawalUpdatesBalance" finished-at="2026-11-12T13:41:55 IST" duration-ms="7366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWithdrawalUpdatesBalance -->
+      </class> <!-- com.banking.WithdrawalTests -->
+      <class name="com.banking.EmptyDepositTests">
+        <test-method signature="testEmptyDeposit()[pri:0, instance:com.banking.EmptyDepositTests@123f1134]" started-at="2026-11-12T13:40:10 IST" name="testEmptyDeposit" finished-at="2026-11-12T13:40:26 IST" duration-ms="15238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyDeposit -->
+      </class> <!-- com.banking.EmptyDepositTests -->
+      <class name="com.banking.WithdrawalBalanceVerificationTests">
+        <test-method signature="testWithdrawalReducesBalanceCorrectly()[pri:0, instance:com.banking.WithdrawalBalanceVerificationTests@2893de87]" started-at="2026-11-12T13:41:38 IST" name="testWithdrawalReducesBalanceCorrectly" finished-at="2026-11-12T13:41:48 IST" duration-ms="9873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithdrawalReducesBalanceCorrectly -->
+      </class> <!-- com.banking.WithdrawalBalanceVerificationTests -->
+      <class name="com.banking.TransactionResetTests">
+        <test-method signature="verifyTransactionResetButton()[pri:0, instance:com.banking.TransactionResetTests@20d3d15a]" started-at="2026-11-12T13:41:31 IST" name="verifyTransactionResetButton" finished-at="2026-11-12T13:41:38 IST" duration-ms="7011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTransactionResetButton -->
+      </class> <!-- com.banking.TransactionResetTests -->
+      <class name="com.banking.TransactionHistoryTests">
+        <test-method signature="verifyDepositAppearsInTransactionHistory()[pri:0, instance:com.banking.TransactionHistoryTests@214b199c]" started-at="2026-11-12T13:41:23 IST" name="verifyDepositAppearsInTransactionHistory" finished-at="2026-11-12T13:41:31 IST" duration-ms="7945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDepositAppearsInTransactionHistory -->
+      </class> <!-- com.banking.TransactionHistoryTests -->
+      <class name="com.banking.TransactionDateVerificationTests">
+        <test-method signature="testTransactionDateIsDisplayed()[pri:0, instance:com.banking.TransactionDateVerificationTests@5d740a0f]" started-at="2026-11-12T13:41:12 IST" name="testTransactionDateIsDisplayed" finished-at="2026-11-12T13:41:23 IST" duration-ms="11337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransactionDateIsDisplayed -->
+      </class> <!-- com.banking.TransactionDateVerificationTests -->
+      <class name="com.banking.InvalidWithdrawalTests">
+        <test-method signature="verifyWithdrawalAboveBalanceIsRejected()[pri:0, instance:com.banking.InvalidWithdrawalTests@25b485ba]" started-at="2026-11-12T13:40:55 IST" name="verifyWithdrawalAboveBalanceIsRejected" finished-at="2026-11-12T13:41:03 IST" duration-ms="8544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWithdrawalAboveBalanceIsRejected -->
+      </class> <!-- com.banking.InvalidWithdrawalTests -->
+      <class name="com.banking.CustomerLogoutTests">
+        <test-method signature="testCustomerLogout()[pri:0, instance:com.banking.CustomerLogoutTests@1b083826]" started-at="2026-11-12T13:39:39 IST" name="testCustomerLogout" finished-at="2026-11-12T13:39:45 IST" duration-ms="6118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCustomerLogout -->
+      </class> <!-- com.banking.CustomerLogoutTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="190.753" tests="20" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation\target\test-classes;C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation\target\classes;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-java\4.38.0\selenium-java-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-api\4.38.0\selenium-api-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.38.0\selenium-chrome-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.38.0\selenium-chromium-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-json\4.38.0\selenium-json-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.38.0\selenium-manager-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v140\4.38.0\selenium-devtools-v140-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.38.0\selenium-devtools-v141-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.38.0\selenium-devtools-v142-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.38.0\selenium-edge-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.38.0\selenium-firefox-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-http\4.38.0\selenium-http-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.38.0\selenium-ie-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.38.0\selenium-remote-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-api\1.55.0\opentelemetry-api-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-context\1.55.0\opentelemetry-context-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-common\1.55.0\opentelemetry-common-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.55.0\opentelemetry-exporter-logging-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.55.0\opentelemetry-sdk-common-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.55.0\opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.55.0\opentelemetry-sdk-extension-autoconfigure-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.55.0\opentelemetry-sdk-trace-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.55.0\opentelemetry-sdk-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.55.0\opentelemetry-sdk-metrics-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.55.0\opentelemetry-sdk-logs-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-os\4.38.0\selenium-os-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.38.0\selenium-safari-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-support\4.38.0\selenium-support-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\Abhinav&apos;s pc\AppData\Local\Temp\surefire11778729822007722157\surefirebooter-20261112133910323_3.jar C:\Users\Abhinav&apos;s pc\AppData\Local\Temp\surefire11778729822007722157 2026-11-12T13-39-10_118-jvmRun1 surefire-20261112133910323_1tmp surefire_0-20261112133910323_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation\target\test-classes;C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation\target\classes;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-java\4.38.0\selenium-java-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-api\4.38.0\selenium-api-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.38.0\selenium-chrome-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.38.0\selenium-chromium-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-json\4.38.0\selenium-json-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.38.0\selenium-manager-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v140\4.38.0\selenium-devtools-v140-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.38.0\selenium-devtools-v141-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.38.0\selenium-devtools-v142-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.38.0\selenium-edge-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.38.0\selenium-firefox-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-http\4.38.0\selenium-http-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.38.0\selenium-ie-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.38.0\selenium-remote-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-api\1.55.0\opentelemetry-api-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-context\1.55.0\opentelemetry-context-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-common\1.55.0\opentelemetry-common-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.55.0\opentelemetry-exporter-logging-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.55.0\opentelemetry-sdk-common-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.55.0\opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.55.0\opentelemetry-sdk-extension-autoconfigure-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.55.0\opentelemetry-sdk-trace-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.55.0\opentelemetry-sdk-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.55.0\opentelemetry-sdk-metrics-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.55.0\opentelemetry-sdk-logs-1.55.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-os\4.38.0\selenium-os-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.38.0\selenium-safari-driver-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\seleniumhq\selenium\selenium-support\4.38.0\selenium-support-4.38.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Abhinav&apos;s pc\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Abhinav&apos;s pc"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Abhinav&apos;s pc\AppData\Local\Temp\surefire11778729822007722157\surefirebooter-20261112133910323_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="user.name" value="Abhinav&apos;s pc"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Abhinav&apos;s pc\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ABHINA~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="C:\Users\Abhinav&apos;s pc\BankingAutomation\BankingAutomation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Program Files\Java\jdk-25\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\nvm;C:\nvm4w\nodejs;C:\Program Files\Git\cmd;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.10.0\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.10.0\bin;C:\Users\Abhinav&apos;s pc\AppData\Local\Microsoft\WindowsApps;C:\Users\Abhinav&apos;s pc\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\nvm;C:\nvm4w\nodejs;C:\Users\Abhinav&apos;s pc\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\Abhinav&apos;s pc\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\Abhinav&apos;s pc\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Abhinav&apos;s pc\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="verifyBalanceAfterDepositAndWithdrawal" classname="com.banking.BalanceVerificationTests" time="14.684">
+    <system-out><![CDATA[Initial Balance: 0.0
+After Deposit: 100.0
+After Withdrawal: 50.0
+Balance verification after deposit and withdrawal passed.
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Nov 12, 2026 1:39:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyCustomerAccountDetails" classname="com.banking.CustomerAccountDetailsTests" time="7.045">
+    <system-out><![CDATA[Customer login successful: Harry Potter
+Customer: Harry Potter
+Account details displayed successfully.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyCustomerCanLogin" classname="com.banking.CustomerLoginTests" time="6.211">
+    <system-out><![CDATA[Customer login successful.
+Customer: Harry Potter
+Customer dashboard: Visible
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCustomerLogout" classname="com.banking.CustomerLogoutTests" time="6.118">
+    <system-out><![CDATA[Customer login successful.
+Customer logout test passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCustomerDropdownOptions" classname="com.banking.CustomerSelectionTests" time="4.895">
+    <system-out><![CDATA[Customer dropdown options verified successfully.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyDepositUpdatesBalance" classname="com.banking.DepositTests" time="8.214">
+    <system-out><![CDATA[Initial balance: 0.0
+Deposit amount: 100
+Updated balance: 100.0
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDepositTransactionRecord" classname="com.banking.DepositTransactionRecordTests" time="12.21">
+    <system-out><![CDATA[Message after deposit: Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 250 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+URL after clicking Transactions: https://www.globalsqa.com/angularJs-protractor/BankingProject/#/listTx
+Transaction rows found: 2
+Page after clicking Transactions:
+Home
+XYZ Bank
+Logout
+Back
+Reset
+Date-Time Amount Transaction Type
+Nov 12, 2026 1:40:04 PM 250 Credit
+>
+Transaction rows found: 2
+ROW HTML: <tr>
+        <td>
+          <a href="#" ng-click="sortType = 'date'; sortReverse = !sortReverse">
+            Date-Time
+          </a>
+        </td>
+        <td><a>Amount</a></td>
+        <td><a>Transaction Type</a></td>
+      </tr>
+ROW TEXT: Date-Time Amount Transaction Type
+ROW HTML: <tr id="anchor0" ng-repeat="tx in transactions | orderBy:sortType:sortReverse | sDate:startDate:end" class="ng-scope">
+        <td class="ng-binding">Nov 12, 2026 1:40:04 PM</td>
+        <td class="ng-binding">250</td>
+        <td class="ng-binding">Credit</td>
+      </tr>
+ROW TEXT: Nov 12, 2026 1:40:04 PM 250 Credit
+Page source contains 250: true
+Deposit transaction record verified successfully.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:39:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:39:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyDeposit" classname="com.banking.EmptyDepositTests" time="15.238">
+    <system-out><![CDATA[Empty deposit validation test passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyWithdrawal" classname="com.banking.EmptyWithdrawalTests" time="6.84">
+    <system-out><![CDATA[Empty withdrawal validation test passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyWithdrawalWithInsufficientBalance" classname="com.banking.InsufficientBalanceWithdrawalTests" time="7.555">
+    <system-out><![CDATA[Initial balance: 0.0
+Final balance: 0.0
+Insufficient-balance withdrawal test passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyNoCustomerIsSelectedInitially" classname="com.banking.InvalidCustomerLoginTests" time="4.859">
+    <system-out><![CDATA[Verified: No customer is selected by default.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyZeroDepositDoesNotIncreaseBalance" classname="com.banking.InvalidDepositTests" time="10.13">
+    <system-out><![CDATA[Initial balance: 0.0
+Balance after zero deposit: 0.0
+Zero deposit did not increase the balance.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyWithdrawalAboveBalanceIsRejected" classname="com.banking.InvalidWithdrawalTests" time="8.543">
+    <system-out><![CDATA[Invalid withdrawal rejected. Balance remains: 100.0
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:40:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:40:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testNegativeDeposit" classname="com.banking.NegativeDepositTests" time="8.242">
+    <system-out><![CDATA[Negative deposit validation test passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:04 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransactionDateIsDisplayed" classname="com.banking.TransactionDateVerificationTests" time="11.337">
+    <system-out><![CDATA[TRANSACTION TABLE CONTENT:
+Date-Time Amount Transaction Type
+Transaction rows found: 1
+ROW TEXT: Date-Time Amount Transaction Type
+ROW HTML: <tr>
+        <td>
+          <a href="#" ng-click="sortType = 'date'; sortReverse = !sortReverse">
+            Date-Time
+          </a>
+        </td>
+        <td><a>Amount</a></td>
+        <td><a>Transaction Type</a></td>
+      </tr>
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyDepositAppearsInTransactionHistory" classname="com.banking.TransactionHistoryTests" time="7.944">
+    <system-out><![CDATA[Deposit confirmation received.
+========== PAGE AFTER DEPOSIT ==========
+Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+========== BALANCE-RELATED ELEMENTS ==========
+Tag: html | Text: Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: body | Text: Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: div | Text: Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: div | Text: Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: div | Text: Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: div | Text: Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 200 , Currency : Dollar
+
+Transactions Deposit
+Withdrawl
+Deposit Successful
+Amount to be Deposited :
+
+Deposit
+Tag: div | Text: Account Number : 1004 , Balance : 200 , Currency : Dollar
+Current URL after deposit: https://www.globalsqa.com/angularJs-protractor/BankingProject/#/account
+========== TRANSACTION HISTORY DEBUG ==========
+Current URL: https://www.globalsqa.com/angularJs-protractor/BankingProject/#/listTx
+Page content:
+Home
+XYZ Bank
+Logout
+Back
+Reset
+Date-Time Amount Transaction Type
+Nov 12, 2026 1:41:29 PM 200 Credit
+>
+Number of tables: 1
+Number of table rows: 2
+Number of table cells: 6
+ROW: Date-Time Amount Transaction Type
+  CELL: [Date-Time]
+  CELL: [Amount]
+  CELL: [Transaction Type]
+ROW: Nov 12, 2026 1:41:29 PM 200 Credit
+  CELL: [Nov 12, 2026 1:41:29 PM]
+  CELL: [200]
+  CELL: [Credit]
+==============================================
+========== TRANSACTION HISTORY DEBUG ==========
+Current URL: https://www.globalsqa.com/angularJs-protractor/BankingProject/#/listTx
+History text:
+Home
+XYZ Bank
+Logout
+Back
+Reset
+Date-Time Amount Transaction Type
+Nov 12, 2026 1:41:29 PM 200 Credit
+>
+========== TABLE ROWS ==========
+ROW: [Date-Time Amount Transaction Type]
+ROW: [Nov 12, 2026 1:41:29 PM 200 Credit]
+===============================================
+PASS: Deposit of 200 was found in transaction history.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:24 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:24 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyTransactionResetButton" classname="com.banking.TransactionResetTests" time="7.013">
+    <system-out><![CDATA[Transaction history reset button is available.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawalReducesBalanceCorrectly" classname="com.banking.WithdrawalBalanceVerificationTests" time="9.873">
+    <system-out><![CDATA[Withdrawal balance verification passed.
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyWithdrawalUpdatesBalance" classname="com.banking.WithdrawalTests" time="7.366">
+    <system-out><![CDATA[Initial balance: 0.0
+Balance after deposit: 100.0
+Balance after withdrawal attempt: 50
+Withdrawal amount: 50
+Final balance: 50.0
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawalTransactionRecord" classname="com.banking.WithdrawalTransactionRecordTests" time="25.636">
+    <failure message="Expected condition failed: waiting for com.banking.WithdrawalTransactionRecordTests$$Lambda/0x00000000371b4a38@50785f86 (tried for 15 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.51, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\ABHINA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57148}, goog:processID: 35088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57148/devtoo..., se:cdpVersion: 157.0.8103.51, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 0db7ec4c460c45ad5ebce665e7eb156e" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.banking.WithdrawalTransactionRecordTests$$Lambda/0x00000000371b4a38@50785f86 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.51, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\ABHINA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57148}, goog:processID: 35088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57148/devtoo..., se:cdpVersion: 157.0.8103.51, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0db7ec4c460c45ad5ebce665e7eb156e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.banking.WithdrawalTransactionRecordTests.testWithdrawalTransactionRecord(WithdrawalTransactionRecordTests.java:121)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[URL after withdrawal: https://www.globalsqa.com/angularJs-protractor/BankingProject/#/account
+Page after withdrawal:
+Home
+XYZ Bank
+Logout
+Welcome Harry Potter !!
+1004
+1005
+1006
+
+Account Number : 1004 , Balance : 150 , Currency : Dollar
+
+Transactions Deposit Withdrawl
+Transaction successful
+Amount to be Withdrawn :
+
+Withdraw
+]]></system-out>
+    <system-err><![CDATA[Nov 12, 2026 1:41:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 157
+Nov 12, 2026 1:41:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 157.0.8103.51. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.38.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
